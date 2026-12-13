@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "slug": "<slug>",
+  "project_folder": "<slug>-migration",
+  "plan_revision": 1,
+  "phase": "checklist_generated",
+  "created_at": "<ISO 8601 timestamp>",
+  "updated_at": "<ISO 8601 timestamp>",
+  "tasks": [
+    {
+      "id": "T-01",
+      "phase_ref": null,
+      "description": "Scaffold project structure, configuration layer and logging",
+      "target_path": "<slug>-migration/",
+      "status": "pending",
+      "optional": false,
+      "depends_on": [],
+      "result": null,
+      "updated_at": null
+    },
+    {
+      "id": "T-02",
+      "phase_ref": "PH-01",
+      "description": "<Implement the module for plan phase PH-01>",
+      "target_path": "<repo-relative path from the plan>",
+      "status": "pending",
+      "optional": false,
+      "depends_on": ["T-01"],
+      "result": null,
+      "updated_at": null
+    }
+  ]
+}

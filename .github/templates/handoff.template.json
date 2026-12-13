@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "slug": "<slug>",
+  "created_at": "<ISO 8601 timestamp>",
+  "updated_at": "<ISO 8601 timestamp>",
+  "migration_type": "<catalog id, e.g. database>",
+  "source": { "name": "<generic source name>", "type": "<source type>" },
+  "target": { "name": "<generic target name>", "type": "<target type>" },
+  "strategy": "<recommended strategy name>",
+  "phase": "intake",
+  "plan_revision": 1,
+  "approved": false,
+  "approved_at": null,
+  "approver_note": null,
+  "assumptions": { "total": 0, "high_impact": 0, "unconfirmed_high_impact": 0 },
+  "review": { "passed": false, "blocking_issues": 0, "warnings": 0 },
+  "open_questions": []
+}
