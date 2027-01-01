@@ -20,6 +20,8 @@ language or framework conversion, an infrastructure or application
 replatform, a messaging or storage move, an identity migration or a SaaS
 transition.
 
+Sample walkthrough: [Migration Agent Kit Demo Use Case](../Migration_Agent_Kit_Demo_Use_Case.docx).
+
 Two agents do the work, deliberately kept apart:
 
 | Agent | Role | Phases |
